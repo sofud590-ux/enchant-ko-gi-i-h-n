@@ -3,9 +3,10 @@
 	"id": "unlimitedenchant",
 	"version": "${version}",
 	"name": "Unlimited Enchant",
-	"description": "Bo gioi han cap enchant: moi enchant co the len toi cap toi da ma game cho phep (255).",
+	"description": "Bo gioi han cap enchant: moi enchant co the len toi cap XX (20).",
 	"authors": [],
-	"license": "	"icon": "assets/unlimitedenchant/icon.png",",
+	"license": "MIT",
+	"icon": "assets/unlimitedenchant/icon.png",
 	"environment": "*",
 	"mixins": [
 		"unlimitedenchant.mixins.json"
