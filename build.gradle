@@ -1,6 +1,5 @@
 plugins {
-	// Minecraft 26.1+ khong obfuscate nen dung plugin khong remap
-	id 'net.fabricmc.fabric-loom' version "${project.loom_version}"
+	id 'net.fabricmc.fabric-loom' version '1.15-SNAPSHOT'
 	id 'maven-publish'
 }
 
