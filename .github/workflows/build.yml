@@ -10,6 +10,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Dat icon cho mod
+        run: |
+          mkdir -p src/main/resources/assets/unlimitedenchant
+          cp "images~2.png" src/main/resources/assets/unlimitedenchant/icon.png
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -24,4 +29,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: unlimited-enchant
-          path: build/libs/*.jar
+          path: |
+            build/libs/*.jar
+            !build/libs/*-sources.jar
